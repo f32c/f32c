@@ -39,7 +39,7 @@ if {[string index [lindex $argv 0] 0] == "-"} {
 }
 
 if {$argc < 2} {
-    puts "Usage: isa_check.tcl [options] arch ifile"
+    puts "Usage: isa_check.tcl \[options\] arch ifile"
     exit 1
 }
 
