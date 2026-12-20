@@ -179,6 +179,7 @@ task_alloc(size_t stacksiz)
 }
 
 
+#pragma weak sched_yield
 int
 sched_yield(void)
 {
