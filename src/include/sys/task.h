@@ -27,6 +27,7 @@
 #define _SYS_TASK_H_
 
 #include <signal.h>
+#include <stdbool.h>
 
 #include <sys/queue.h>
 #include <sys/signalvar.h>
